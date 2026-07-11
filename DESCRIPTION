@@ -1,0 +1,39 @@
+Package: AutoEDA
+Type: Package
+Title: Automatic Exploratory Data Analysis
+Version: 0.0.1
+Authors@R:
+    person(
+      given = "Vinodhkumar",
+      family = "",
+      role = c("aut", "cre"),
+      email = "vinodhkumar.rajendran@gmail.com"
+    )
+Description: Automatically performs exploratory data analysis,
+    including data summaries, missing value analysis,
+    descriptive statistics, visualizations, correlation analysis,
+    outlier detection, and report generation.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 8.0.0
+Depends:
+    R (>= 4.2)
+Imports:
+    dplyr,
+    ggplot2,
+    tidyr,
+    psych,
+    corrplot,
+    FactoMineR,
+    factoextra,
+    GGally,
+    cluster,
+    NbClust,
+    openxlsx,
+    naniar,
+    visdat
+Suggests: 
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
